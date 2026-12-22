@@ -1,22 +1,12 @@
 {
-  "permissions": {
-    "deny": [
-      "mcp__*",
-      "ListMcpResourcesTool",
-      "ReadMcpResourceTool",
-      "ReadMcpResourceDirTool",
-      "SendMessage",
-      "ListAgents",
-      "Artifact",
-      "Bash(git checkout *)",
-      "Bash(git switch *)"
-    ]
-  },
   "hooks": {
     "SessionStart": [
       {
         "hooks": [
-          { "type": "command", "command": "python3 -I \"$CLAUDE_PROJECT_DIR/.claude/second_lock.py\"" }
+          {
+            "type": "command",
+            "command": "python3 -I \"$CLAUDE_PROJECT_DIR/.claude/second_lock.py\""
+          }
         ]
       }
     ]

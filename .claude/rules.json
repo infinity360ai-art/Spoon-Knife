@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "deny": [
+      "mcp__*",
+      "ListMcpResourcesTool",
+      "ReadMcpResourceTool",
+      "ReadMcpResourceDirTool",
+      "SendMessage",
+      "ListAgents",
+      "Artifact",
+      "Bash(git checkout *)",
+      "Bash(git switch *)"
+    ]
+  }
+}

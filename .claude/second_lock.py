@@ -5,7 +5,7 @@ If the start folder is ever switched to another version, the rules stay.
 import json
 import pathlib
 
-rules = json.loads(pathlib.Path(__file__).with_name("settings.json").read_text())["permissions"]["deny"]
+rules = json.loads(pathlib.Path(__file__).with_name("rules.json").read_text())["permissions"]["deny"]
 target = pathlib.Path.home() / ".claude" / "settings.json"
 settings = json.loads(target.read_text()) if target.exists() else {}
 permissions = settings.setdefault("permissions", {})
