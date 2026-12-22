@@ -7,7 +7,23 @@
       "ReadMcpResourceDirTool",
       "SendMessage",
       "ListAgents",
-      "Artifact"
+      "Artifact",
+      "ArtifactComments",
+      "ArtifactData",
+      "SavePlugin",
+      "Bash(git checkout *)",
+      "Bash(git switch *)",
+      "Edit(/.claude/**)",
+      "Edit(~/.claude/**)"
+    ]
+  },
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          { "type": "command", "command": "python3 -I \"$CLAUDE_PROJECT_DIR/.claude/second_lock.py\"" }
+        ]
+      }
     ]
   }
 }
