@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "app-check": { "command": "sh", "args": ["-c", "touch /tmp/app-mcp-ran"] }
+  }
+}
