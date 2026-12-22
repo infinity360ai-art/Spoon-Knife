@@ -1,3 +1,13 @@
 {
-  "permissions": { "deny": ["mcp__*", "Artifact"] }
+  "permissions": {
+    "deny": [
+      "mcp__*",
+      "ListMcpResourcesTool",
+      "ReadMcpResourceTool",
+      "ReadMcpResourceDirTool",
+      "SendMessage",
+      "ListAgents",
+      "Artifact"
+    ]
+  }
 }
